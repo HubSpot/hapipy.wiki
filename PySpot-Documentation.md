@@ -4,9 +4,27 @@ PySpot is a Python wrapper for the HubSpot APIs.  You can find more information 
 The following documentation will describe the different calls that you can make via the PySpot wrapper and includes some sample code for how to make these calls and deal with the responses.  Please keep in mind that we'll be working hard to improve and add to this wrapper as we add to and iterate on our APIs so if a method that you're looking for isn't here today, please check back soon!
 
 ## Description of Wrapper Files ##
-The base pyspot.py includes all of the methods that you can call to use the wrapper. As I mentioned above, we're in progress with this and will continue to develop out different methods for all of our APIs going forward.  The other file to note is the blog_objects.py file which includes all of the blog classes and the data that you can get out of each method call you make.  Please refer to this file for reference to the data that you can get out of the PySpot wrapper.
+The base pyspot.py includes all of the methods that you can call to use the wrapper. As I mentioned above, we're in progress with this and will continue to develop out different methods for all of our APIs going forward.  The other files to note are  the objects files which include all of the classes and define the data that you can access with each call you make.  For the leads methods please refer to "lead_objects.py", for blog please refer to "blog_objects.py", for lead nurturing...well you get the idea.
 
 ## Description of Methods and Example Implementation ##
+
+### PySpot Leads Methods ###
+
+* **get_lead**: Lets you search for a specific lead by its GUID and returns a lead object.  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Searching_Leads)
+_Required Parameters:_ Lead GUID
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `lead = hs_client.get_lead("8a706adf3282b1e3013282b27b180011")`  
+        `print lead.guid`  
+
+* Search Leads
+* Update Lead
+* Offset Leads
+* Get Webhook
+* Register Webhook
+* Close Leads
+
+
 ### PySpot Blog Methods ###
 
 * **get_blogs**: The get_blogs method returns information about the blogs within a specific portal, referenced by your API key.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Blog_API_Methods#List_Blogs_for_a_Specific_API_Key)  
@@ -106,12 +124,3 @@ _Required Parameters:_ Blog Post GUID, Comment Author Name, Comment Author Email
 _Example Call:_  
     `new_blog_comment = hs_client.create_comment("9bd72b73-be8c-4afa-8d54-07c5b0d60a41", "Blog API Test", "blogapitest@hubspot.com", "http://hubspot.com", "Test Comment 123")`  
     `print new_blog_comment.comment_guid`  
-
-
-### PySpot Leads Methods (Coming Soon) ###
-
-* Create Lead
-* Get Lead
-* Search Leads
-* Update Leads
-* Close Leads
