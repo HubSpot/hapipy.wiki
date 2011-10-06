@@ -10,7 +10,7 @@ The base pyspot.py includes all of the methods that you can call to use the wrap
 
 ### PySpot Leads Methods ###
 
-#### Please refer to the the 'lead_objects.py' file in the repository for reference to the fields that are available to you on each Lead object. ####
+Please refer to the the 'lead_objects.py' file in the repository for reference to the fields that are available to you on each Lead object.
 
 * **get_lead**: Lets you search for a specific lead by its GUID and returns a lead object.  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Searching_Leads)  
 _Required Parameters:_ Lead GUID  
