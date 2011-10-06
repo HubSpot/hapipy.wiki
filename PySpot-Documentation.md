@@ -57,6 +57,47 @@ _Example Call:_
     `new_lead = hs_client.close_lead("731d51afde694045a523ca83c15a06ec", "353894400000")`  
     `print new_lead.is_customer`  
 
+### PySpot Lead Nurturing Methods ###
+
+Please refer to the 'lead_nurturing_objects.py' file in the repository for reference to the fields that are available to you on each Lead Nurturing object.
+
+* **get_campaigns**: This method enables you to get all ACTIVE campaigns for a given portal that have been created.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Get_Campaign_Details)  
+_Required Parameters:_ None  
+_Example Call:_  
+    `hs_client = HubSpotLeadNurtureClient("demo")`  
+    `new_cams = hs_client.get_campaigns()`  
+    `for lns in new_cams:`  
+        `print lns.guid`  
+
+* **get_leads**: This method enables you to get all leads who are enrolled in a particular lead nurturing campaign.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Get_Leads_in_a_Campaign)  
+_Required Parameters:_ Campaign Guid  
+_Example Call:_  
+    `hs_client = HubSpotLeadNurtureClient("demo")`  
+    `new_cams = hs_client.get_leads("4159b174-8aeb-4746-abdc-9dfe013d47dc")`  
+    `for lns in new_cams:`    
+        `print lns.lead_guid`  
+
+* **get_history**: This action will give you the Lead Nurturing history of the specified lead.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Get_Campaign_History_for_a_Lead)  
+_Required Parameters:_ Lead Guid  
+_Example Call:_  
+    `hs_client = HubSpotLeadNurtureClient("demo")`  
+    `new_cams = hs_client.get_leads("8a706adf32691328013269138e9a0008")`  
+    `for lns in new_cams:`  
+        `print lns.lead_guid`    
+
+* **enroll_lead**: This action will enroll a specified lead into a specified HubSpot lead nurturing campaign.  It doesn't return anything but a simple string with some messaging as to the call made  For reference and more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Enroll_a_Lead_in_a_Campaign)  
+_Required Parameters:_ Campaign Guid, Lead Guid  
+_Example Call:_  
+    `hs_client = HubSpotLeadNurtureClient("demo")`  
+    `new_cams = hs_client.enroll_lead("4159b174-8aeb-4746-abdc-9dfe013d47dc", "8a706adf32691328013269138e9a0008")`  
+    `print new_cams`  
+
+* **unenroll_lead**: This action will remove a specified lead from a specified HubSpot lead nurturing campaign.  It doesn't return anything but a simple string with some messaging as to the call made  For reference and more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Remove_a_Lead_from_a_Campaign)  
+_Required Parameters:_ Campaign Guid, Lead Guid  
+_Example Call:_  
+    `hs_client = HubSpotLeadNurtureClient("demo")`  
+    `new_cams = hs_client.enroll_lead("4159b174-8aeb-4746-abdc-9dfe013d47dc", "8a706adf32691328013269138e9a0008")`  
+    `print new_cams`  
 
 ### PySpot Blog Methods ###
 
