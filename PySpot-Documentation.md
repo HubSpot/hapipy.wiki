@@ -54,9 +54,8 @@ _Example Call:_
 _Required Parameters:_ Lead Guid, Close Time (optional) represented in unix time (milliseconds since the epoch).
 _Example Call:_  
     `hs_client = HubSpotLeadsClient("demo")`  
-    `leads = hs_client.offset_leads("100")`  
-    `for lead in leads:`  
-        `print lead.guid`  
+    `new_lead = hs_client.close_lead("731d51afde694045a523ca83c15a06ec", "353894400000")`  
+    `print new_lead.is_customer`  
 
 
 ### PySpot Blog Methods ###
