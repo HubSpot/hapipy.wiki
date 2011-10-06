@@ -10,6 +10,8 @@ The base pyspot.py includes all of the methods that you can call to use the wrap
 
 ### PySpot Leads Methods ###
 
+#### Please refer to the the 'lead_objects.py' file in the repository for reference to the fields that are available to you on each Lead object. ####
+
 * **get_lead**: Lets you search for a specific lead by its GUID and returns a lead object.  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Searching_Leads)  
 _Required Parameters:_ Lead GUID  
 _Example Call:_  
@@ -17,8 +19,23 @@ _Example Call:_
     `lead = hs_client.get_lead("8a706adf3282b1e3013282b27b180011")`  
         `print lead.guid`  
 
-* Search Leads
-* Update Lead
+* **search_leads**: Lets you search for leads by name, email address and company.  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Searching_Leads)  
+_Required Parameters:_ Search Parameter  
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `leads = hs_client.search_leads("Maxey")`  
+    `for lead in leads:`  
+        `print lead.guid`  
+
+* **update_lead**: Lets you update a lead's information within HubSpot. This is useful for updating after a lead re-converts. It can also be useful to change a lead's grade (the "score" field).  
+This method will let you return any lead field like the previous methods listed above.  If the update of your lead fails however, it will return a bit of JSON code to you with the HTTP status and message (reason the failure occurred).  
+For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Updating_Leads)  
+_Required Parameters:_ Lead Guid, Update data (in key:value pair format as shown below in the method call)  
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `new_lead = hs_client.update_lead("8a706adf3240e8c7013240ea3d7c01b4", {"email":"testing@hubspot.com"})`  
+    `print new_lead.email`  
+
 * Offset Leads
 * Get Webhook
 * Register Webhook
