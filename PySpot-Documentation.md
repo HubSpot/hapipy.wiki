@@ -36,13 +36,32 @@ _Example Call:_
     `new_lead = hs_client.update_lead("8a706adf3240e8c7013240ea3d7c01b4", {"email":"testing@hubspot.com"})`  
     `print new_lead.email`  
 
-* Offset Leads
-* Get Webhook
-* Register Webhook
-* Close Leads
+* **offset_leads**: Enables you to specify an "offset" on your call to the Leads API.  This is useful for paginating leads, as the maximum amount of leads that can be returned to you in one API call is 100.  Offset lets you start your leads call at lead "offset".  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Searching_Leads)  
+_Required Parameters:_ offset value  
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `leads = hs_client.offset_leads("100")`  
+    `for lead in leads:`  
+        `print lead.guid`  
+
+* **register_webhook**: Lets you register a HubSpot Leads API webhook.  
+_Required Parameters:_ endpoint URL  
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `webhook = hs_client.register_webhook("https://examplesite.com/webhook/endpoint/")`  
+
+* **close_lead**: Enables you to close a lead in HubSpot. This operation will convert a lead from its current lead status to a customer status and will be reflected as such in HubSpot's analytics.  If you call this method without a "close time", the lead will be closed using the current time as the close time.  For more information on this operation, please [click here.] (http://docs.hubapi.com/wiki/Updating_Leads)  
+_Required Parameters:_ Lead Guid, Close Time (optional) represented in unix time (milliseconds since the epoch).
+_Example Call:_  
+    `hs_client = HubSpotLeadsClient("demo")`  
+    `leads = hs_client.offset_leads("100")`  
+    `for lead in leads:`  
+        `print lead.guid`  
 
 
 ### PySpot Blog Methods ###
+
+Please refer to the the 'blog_objects.py' file in the repository for reference to the fields that are available to you on each Lead object.
 
 * **get_blogs**: The get_blogs method returns information about the blogs within a specific portal, referenced by your API key.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Blog_API_Methods#List_Blogs_for_a_Specific_API_Key)  
 _Required Parameters:_ None  
