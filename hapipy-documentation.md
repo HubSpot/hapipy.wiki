@@ -1,14 +1,14 @@
 ## What is it? ##
-PySpot is a Python wrapper for the HubSpot APIs.  You can find more information about HubSpot's APIs here: [[http://docs.hubapi.com]].  The PySpot wrapper is meant to make it easier for external developers to use the HubSpot APIs by giving easy access to data that gets returned to you after an API call gets made.  
+hapipy is a Python wrapper for the HubSpot APIs.  You can find more information about HubSpot's APIs here: [[http://docs.hubapi.com]].  The hapipy wrapper is meant to make it easier for external developers to use the HubSpot APIs by giving easy access to data that gets returned to you after an API call gets made.  
 
-The following documentation will describe the different calls that you can make via the PySpot wrapper and includes some sample code for how to make these calls and deal with the responses.  Please keep in mind that we'll be working hard to improve and add to this wrapper as we add to and iterate on our APIs so if a method that you're looking for isn't here today, please check back soon!
+The following documentation will describe the different calls that you can make via the hapipy wrapper and includes some sample code for how to make these calls and deal with the responses.  Please keep in mind that we'll be working hard to improve and add to this wrapper as we add to and iterate on our APIs so if a method that you're looking for isn't here today, please check back soon!
 
 ## Description of Wrapper Files ##
-The base pyspot.py includes all of the methods that you can call to use the wrapper. As I mentioned above, we're in progress with this and will continue to develop out different methods for all of our APIs going forward.  The other files to note are  the objects files which include all of the classes and define the data that you can access with each call you make.  For the leads methods please refer to "lead_objects.py", for blog please refer to "blog_objects.py", for lead nurturing...well you get the idea.
+The base hapipy.py includes all of the methods that you can call to use the wrapper. As I mentioned above, we're in progress with this and will continue to develop out different methods for all of our APIs going forward.  The other files to note are  the objects files which include all of the classes and define the data that you can access with each call you make.  For the leads methods please refer to "lead_objects.py", for blog please refer to "blog_objects.py", for lead nurturing...well you get the idea.
 
 ## Description of Methods and Example Implementation ##
 
-### PySpot Leads Methods ###
+### hapipy Leads Methods ###
 
 Please refer to the the 'lead_objects.py' file in the repository for reference to the fields that are available to you on each Lead object.
 
@@ -57,7 +57,7 @@ _Example Call:_
     `new_lead = hs_client.close_lead("731d51afde694045a523ca83c15a06ec", "353894400000")`  
     `print new_lead.is_customer`  
 
-### PySpot Lead Nurturing Methods ###
+### hapipy Lead Nurturing Methods ###
 
 Please refer to the 'lead_nurturing_objects.py' file in the repository for reference to the fields that are available to you on each Lead Nurturing object.
 
@@ -99,7 +99,7 @@ _Example Call:_
     `new_cams = hs_client.enroll_lead("4159b174-8aeb-4746-abdc-9dfe013d47dc", "8a706adf32691328013269138e9a0008")`  
     `print new_cams`  
 
-### PySpot Blog Methods ###
+### hapipy Blog Methods ###
 
 Please refer to the the 'blog_objects.py' file in the repository for reference to the fields that are available to you on each Lead object.
 
