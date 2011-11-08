@@ -75,7 +75,7 @@ _Example Call:_
     `hs_client = HubSpotLeadNurtureClient("demo")`  
     `new_cams = hs_client.get_leads("4159b174-8aeb-4746-abdc-9dfe013d47dc")`  
     `for lns in new_cams:`    
-        `print lns.lead_guid`  
+        `print lns.leadGuid`  
 
 * **get_history**: This action will give you the Lead Nurturing history of the specified lead.  For more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Get_Campaign_History_for_a_Lead)  
 _Required Parameters:_ Lead Guid  
@@ -83,7 +83,7 @@ _Example Call:_
     `hs_client = HubSpotLeadNurtureClient("demo")`  
     `new_cams = hs_client.get_leads("8a706adf32691328013269138e9a0008")`  
     `for lns in new_cams:`  
-        `print lns.lead_guid`    
+        `print lns.leadGuid`    
 
 * **enroll_lead**: This action will enroll a specified lead into a specified HubSpot lead nurturing campaign.  It doesn't return anything but a simple string with some messaging as to the call made  For reference and more information on this method, please [click here.] (http://docs.hubapi.com/wiki/Lead_Nurturing_API#Enroll_a_Lead_in_a_Campaign)  
 _Required Parameters:_ Campaign Guid, Lead Guid  
