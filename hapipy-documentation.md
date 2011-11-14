@@ -200,3 +200,7 @@ _Required Parameters:_ Blog Post GUID, Comment Author Name, Comment Author Email
 _Example Call:_  
     `new_blog_comment = hs_client.create_comment("9bd72b73-be8c-4afa-8d54-07c5b0d60a41", "Blog API Test", "blogapitest@hubspot.com", "http://hubspot.com", "Test Comment 123")`  
     `print new_blog_comment.comment_guid`  
+
+### hapipy Prospects Methods ###
+
+Please see http://docs.hubapi.com/wiki/Prospects_API for the main Prospects API documentation.  Then read the [prospects API client] (https://github.com/HubSpot/hapipy/blob/master/hapi/prospects.py) and [unit tests] (https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_prospects.py) to see code examples.
