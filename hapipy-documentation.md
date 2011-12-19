@@ -6,6 +6,9 @@ The following documentation will describe the different calls that you can make 
 ## Description of Wrapper Files ##
 The base hapi.py includes all of the methods that you can call to use the wrapper. As I mentioned above, we're in progress with this and will continue to develop out different methods for all of our APIs going forward.  The other files to note are  the objects files which include all of the classes and define the data that you can access with each call you make.  For the leads methods please refer to "lead_objects.py", for blog please refer to "blog_objects.py", for lead nurturing...well you get the idea.
 
+### PyCurl Dependency ###
+A few API methods require using PyCURL in order to make parallel API calls.  On OSX and Linux machines, PyCURL can be installed via pip (run "pip install pycurl" ).  For windows machines, pre-compiled PyCURL binaries can be downloaded [here for python 2.6 and 2.7](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl), and [and here for python 2.5](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycurl).
+
 ## Description of Methods and Example Implementation ##
 
 ### hapipy Leads Methods ###
