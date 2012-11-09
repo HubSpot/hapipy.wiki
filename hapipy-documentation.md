@@ -32,10 +32,6 @@ Please see http://developers.hubspot.com/docs/endpoints#blog-api for the main Bl
 ### hapipy Prospects Methods ###
 
 Please see http://developers.hubspot.com/docs/endpoints#prospects-api for the main Prospects API documentation.  Then read the [prospects API client] (https://github.com/HubSpot/hapipy/blob/master/hapi/prospects.py) and [unit tests] (https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_prospects.py) to see code examples.
-
-### hapipy Events Methods ###
-
-Please see http://developers.hubspot.com/docs/endpoints#events-api for the main Settings API documentation.  Then read the [events API client] (https://github.com/HubSpot/hapipy/blob/master/hapi/events.py) and [unit tests] (https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_events.py) to see code examples.
  
 ### hapipy Settings Methods ###
 
