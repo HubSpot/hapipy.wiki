@@ -19,7 +19,7 @@ If you're using use API keys, then just keep the file as is currently, replacing
 
 ### hapipy Leads Methods ###
 
-Please see http://developers.hubspot.com/docs/endpoints#leads-api for the main Blog API documentation.  Then read the [blog API client] (https://github.com/HubSpot/hapipy/blob/master/hapi/leads.py) and [unit tests] (https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_leads.py) to see code examples.
+Please see http://developers.hubspot.com/docs/endpoints#leads-api for the main Blog API documentation.  Then read the [blog API client](https://github.com/HubSpot/hapipy/blob/master/hapi/leads.py) and [unit tests](https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_leads.py) to see code examples.
 
 ### hapipy Prospects Methods ###
 
@@ -27,4 +27,4 @@ Please see http://developers.hubspot.com/docs/endpoints#prospects-api for the ma
  
 ### hapipy Settings Methods ###
 
-Please see http://developers.hubspot.com/docs/endpoints#settings-api for the main Settings API documentation.  Then read the [prospects API client] (https://github.com/HubSpot/hapipy/blob/master/hapi/settings.py) and [unit tests] (https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_settings.py) to see code examples.
+Please see http://developers.hubspot.com/docs/endpoints#settings-api for the main Settings API documentation.  Then read the [prospects API client](https://github.com/HubSpot/hapipy/blob/master/hapi/settings.py) and [unit tests](https://github.com/HubSpot/hapipy/blob/master/hapi/test/test_settings.py) to see code examples.
